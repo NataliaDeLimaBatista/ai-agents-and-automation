@@ -1,3 +1,5 @@
+[English](agent-design.md) | [🇧🇷 Português (Brasil)](agent-design.pt-BR.md)
+
 # Agent Design and Evaluation
 
 Readings on choosing an appropriate workflow and verifying its behavior.
@@ -20,3 +22,6 @@ Readings on choosing an appropriate workflow and verifying its behavior.
 ## Evaluation
 
 - [Demystifying evals for AI agents](https://www.anthropic.com/research/demystifying-evals-for-ai-agents)
+
+
+[Study guide](README.md)

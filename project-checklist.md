@@ -1,3 +1,5 @@
+[English](project-checklist.md) | [🇧🇷 Português (Brasil)](project-checklist.pt-BR.md)
+
 # Checklist for AI Agents and Automation
 
 Use these questions to plan an agent or automation and decide how to verify its work.
@@ -18,3 +20,6 @@ Use these questions to plan an agent or automation and decide how to verify its 
 - [ ] Who will be responsible for the results and decisions?
 
 Reliable automation depends on clear goals, appropriate context, limited permissions, useful records, evaluation, and human oversight.
+
+
+[Study guide](README.md)

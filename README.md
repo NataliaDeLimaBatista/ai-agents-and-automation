@@ -1,21 +1,26 @@
+[English](README.md) | [🇧🇷 Português (Brasil)](README.pt-BR.md)
+
+![Natália · BR → Shanghai](signal.svg)
+
 # AI Agents and Automation
 
-Resources for studying agent workflows, tool integration, requirements, and evaluation.
+Design a retry that preserves human edits.
 
-## Start here
+Beginner · No installation. Use paper or a text editor. Optional check with Python 3.10+ and the standard library.
 
-Read *Building Effective Agents* for examples of workflows and agents. Then use the checklist to define a small, testable task and decide how you’ll verify completion.
+**[Try the exercise and check the worked answer](exercise.md)**
 
-## What’s inside
+## Reading path
 
-- [Agent design and evaluation](agent-design.md) — Agent patterns, context, long-running work, and evaluations
-- [Protocols and specifications](protocols-and-specifications.md) — MCP, Spec Kit, and behavior specifications
-- [Project checklist](project-checklist.md) — Questions to discuss before giving a system tools or permissions
+Diagram the fixed steps before choosing an agent. Mark where new evidence or approval is needed. Compare your trace with Building Effective Agents.
 
-## Add a reference
+- [Agent Design and Evaluation](agent-design.md)
+- [Checklist for AI Agents and Automation](project-checklist.md)
+- [Protocols and Specifications](protocols-and-specifications.md)
 
-Add the title and a link to the original source in the relevant file. A sentence about what you learned or why it’s worth reading makes a new article or resource easier to revisit.
 
-<!--
-- [Title](https://example.com) — Why it’s worth reading.
--->
+## Contribute
+
+Open a pull request with both languages, the original source and a test case. Remove personal data from examples.
+
+[Next · responsible-ai-and-governance](https://github.com/NataliaDeLimaBatista/responsible-ai-and-governance/blob/main/README.md)
